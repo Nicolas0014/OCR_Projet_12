@@ -1,0 +1,13 @@
+{
+  "name": "kasa",
+  "private": true,
+  "engines": {
+    "node": "^22.18.0 || >=24.0.0"
+  },
+  "scripts": {
+    "dev:back": "cd dev-react-P12 && node -e \"process.env.PORT='4000'; require('./bin/www')\"",
+    "dev:front": "npm --prefix frontend run dev",
+    "check": "npm --prefix frontend run lint && npm --prefix frontend run typecheck && npm --prefix frontend run test && npm --prefix frontend run build",
+    "check:all": "npm --prefix frontend run lint && npm --prefix frontend run typecheck && npm --prefix frontend run test && npm --prefix frontend run test:e2e"
+  }
+}
