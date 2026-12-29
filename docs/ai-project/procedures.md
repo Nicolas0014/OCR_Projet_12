@@ -22,3 +22,4 @@ Au premier démarrage, l'API remplit sa base et répond 503 pendant ce temps (en
 
 - `npm run check` : lint, typage, tests unitaires, build
 - `npm run check:all` : lint, typage, tests unitaires, build, tests dans le navigateur (port 3000 libre)
+- `npm --prefix kasa_front run test:visuel` : écart avec la maquette et position des éléments (images dans `kasa_front/visuel/resultats`)

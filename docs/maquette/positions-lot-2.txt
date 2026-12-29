@@ -1,0 +1,69 @@
+
+### À propos  (frame 60:1288) x=0.0 y=0.0 l=1440.0 h=1375.4
+Menu (instance 60:1289) x=329.0 y=40.0 l=782.0 h=56.1
+Frame 49 (frame 60:1396) x=162.5 y=136.1 l=1115.0 h=632.0
+Frame 48 (frame 60:1397) x=349.0 y=136.1 l=742.0 h=134.0
+À propos (text 60:1398) x=349.0 y=136.1 l=742.0 h=46.0
+Chez Kasa, nous croyons que chaque voyage mér (text 60:1399) x=349.0 y=190.1 l=742.0 h=80.0
+Frame 47 (frame 60:1400) x=162.5 y=310.1 l=1115.0 h=458.0
+image 3 (rounded-rectangle 60:1403) x=144.0 y=215.2 l=1152.0 h=648.0
+Frame 65 (frame 60:1405) x=162.0 y=808.1 l=1116.0 h=458.0
+Frame 66 (frame 60:1414) x=162.0 y=808.1 l=1116.0 h=458.0
+Frame 63 (frame 60:1406) x=162.0 y=919.1 l=606.0 h=236.0
+Notre mission est simple : (text 60:1407) x=162.0 y=919.1 l=606.0 h=26.0
+Offrir une plateforme fiable et simple d’util (text 60:1408) x=162.0 y=961.1 l=606.0 h=100.0
+Que vous cherchiez un appartement cosy en cen (text 60:1415) x=162.0 y=1077.1 l=606.0 h=78.0
+Frame 49 (frame 60:1409) x=784.0 y=808.1 l=494.0 h=458.0
+image 3 (rounded-rectangle 60:1411) x=624.0 y=807.7 l=814.0 h=458.0
+Wireframe - 1 (frame 60:1344) x=0.0 y=1306.1 l=1440.0 h=69.4
+Logo (instance 60:1345) x=40.0 y=1314.1 l=46.0 h=53.4
+© 2025 Kasa. All rights reserved (text 60:1346) x=1213.0 y=1332.2 l=187.0 h=17.0
+
+### 404 (frame 61:1449) x=0.0 y=0.0 l=1440.0 h=1024.0
+Menu (instance 61:1450) x=329.0 y=40.0 l=782.0 h=56.1
+Frame 70 (frame 61:1498) x=549.0 y=353.8 l=342.0 h=343.0
+Frame 67 (frame 61:1499) x=549.0 y=353.8 l=342.0 h=183.0
+404 (text 61:1500) x=549.0 y=353.8 l=342.0 h=143.0
+Il semble que la page que vous cherchez ait p (text 61:1501) x=549.0 y=496.8 l=342.0 h=40.0
+Frame 69 (frame 61:1502) x=549.0 y=576.8 l=342.0 h=120.0
+Frame 68 (frame 61:1503) x=620.0 y=576.8 l=200.0 h=86.0
+call to action (instance 61:1504) x=620.0 y=576.8 l=200.0 h=36.0
+call to action (instance 61:1505) x=620.0 y=626.8 l=200.0 h=36.0
+Wireframe - 1 (frame 61:1465) x=0.0 y=954.6 l=1440.0 h=69.4
+Logo (instance 61:1466) x=40.0 y=962.6 l=46.0 h=53.4
+© 2025 Kasa. All rights reserved (text 61:1467) x=1213.0 y=980.8 l=187.0 h=17.0
+
+### À propos mobile (frame 48:2022) x=0.0 y=0.0 l=390.0 h=1839.7
+Menu (instance 60:1142) x=0.0 y=0.0 l=390.0 h=85.4
+Frame 57 (frame 60:1143) x=0.0 y=125.4 l=390.0 h=1605.0
+Frame 49 (frame 60:1144) x=16.0 y=125.4 l=358.0 h=692.0
+Frame 48 (frame 60:1145) x=24.0 y=125.4 l=342.0 h=194.0
+À propos (text 60:1146) x=24.0 y=125.4 l=342.0 h=46.0
+Chez Kasa, nous croyons que chaque voyage mér (text 60:1147) x=24.0 y=179.4 l=342.0 h=140.0
+Frame 47 (frame 60:1148) x=24.0 y=359.4 l=342.0 h=458.0
+image 3 (rounded-rectangle 60:1263) x=-212.0 y=359.0 l=814.0 h=458.0
+Frame 65 (frame 60:1275) x=16.0 y=868.4 l=358.0 h=782.0
+Frame 63 (frame 60:1268) x=16.0 y=868.4 l=358.0 h=162.0
+Notre mission est simple : (text 60:1266) x=16.0 y=868.4 l=358.0 h=26.0
+Offrir une plateforme fiable et simple d’util (text 60:1265) x=16.0 y=910.4 l=358.0 h=120.0
+Frame 49 (frame 60:1269) x=16.0 y=1046.4 l=358.0 h=458.0
+johannes-sejer-Xn3vcIpPi1E-unsplash 1 (rounded-rectangle 60:1270) x=-365.0 y=827.4 l=1117.0 h=894.0
+image 3 (rounded-rectangle 60:1271) x=-212.0 y=1046.0 l=814.0 h=458.0
+Que vous cherchiez un appartement cosy en cen (text 60:1274) x=16.0 y=1520.4 l=358.0 h=130.0
+Wireframe - 2 (frame 91:1203) x=0.0 y=1770.4 l=390.0 h=69.4
+Logo (instance 91:1204) x=40.0 y=1778.4 l=46.0 h=53.4
+© 2025 Kasa. All rights reserved (text 91:1205) x=163.0 y=1796.5 l=187.0 h=17.0
+
+### 404 mobile (frame 48:2023) x=0.0 y=0.0 l=390.0 h=844.0
+Menu (instance 60:1417) x=0.0 y=0.0 l=390.0 h=85.4
+Frame 70 (frame 61:1439) x=24.0 y=258.4 l=342.0 h=343.0
+Frame 67 (frame 61:1436) x=24.0 y=258.4 l=342.0 h=183.0
+404 (text 60:1426) x=24.0 y=258.4 l=342.0 h=143.0
+Il semble que la page que vous cherchez ait p (text 60:1427) x=24.0 y=401.4 l=342.0 h=40.0
+Frame 69 (frame 61:1438) x=24.0 y=481.4 l=342.0 h=120.0
+Frame 68 (frame 61:1437) x=95.0 y=481.4 l=200.0 h=86.0
+call to action (instance 60:1431) x=95.0 y=481.4 l=200.0 h=36.0
+call to action (instance 60:1434) x=95.0 y=531.4 l=200.0 h=36.0
+Wireframe - 1 (frame 61:1440) x=0.0 y=774.4 l=390.0 h=69.4
+Logo (instance 61:1441) x=40.0 y=782.4 l=46.0 h=53.4
+© 2025 Kasa. All rights reserved (text 61:1442) x=163.0 y=800.5 l=187.0 h=17.0

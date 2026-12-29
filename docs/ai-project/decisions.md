@@ -42,3 +42,11 @@ Les décisions D1 à D8 sont listées dans `plan-initial.md` (section 6). Ce jou
 - **Alternative** : interroger l'API à chaque visite (plus lent) ou garder plus longtemps (données périmées).
 - **Impact** : une erreur n'est pas conservée. En revanche, l'API doit être allumée pendant la construction du site si une page prérendue lit les logements.
 - **À retenir** : « On relit l'API au plus une fois par minute environ, pas à chaque visiteur. »
+
+## D10 - Deux contrôles de conformité à la maquette
+
+- **Décision** : moins de 5 % de pixels différents, et chaque élément principal visible à 2 px près de sa place dans Figma.
+- **Raison** : la relecture du lot 2 a montré qu'une page sans aucun texte passait sous les 5 %.
+- **Alternative** : baisser le seuil, sans effet, car la page sans texte obtenait un meilleur score que la vraie.
+- **Impact** : les deux contrôles doivent réussir pour chaque écran.
+- **À retenir** : « Un pourcentage global peut être bon alors qu'il manque du contenu. »
