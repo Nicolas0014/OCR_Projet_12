@@ -4,7 +4,8 @@ Les décisions D1 à D8 sont listées dans `plan-initial.md` (section 6). Ce jou
 
 ## D1 - Un seul dépôt
 
-- **Décision** : `frontend/`, `dev-react-P12/` et `docs/` dans le même dépôt.
+- **Décision** : `kasa_front/`, `dev-react-P12/` et `docs/` dans le même dépôt.
+- **Mise à jour du 29/12/2026** : `frontend/` renommé en `kasa_front/` à la demande de l'étudiant. Les commits antérieurs gardent l'ancien nom.
 - **Raison** : un seul lien à rendre, et des versions toujours cohérentes entre le site et l'API.
 - **Alternative** : deux dépôts, utile si deux équipes travaillaient séparément.
 - **Impact** : les 9 commits d'origine du backend sont conservés ; l'envoi vers le dépôt OpenClassrooms est désactivé.
@@ -15,7 +16,7 @@ Les décisions D1 à D8 sont listées dans `plan-initial.md` (section 6). Ce jou
 - **Décision** : les composants serveur appellent Express ; le navigateur ne l'appelle jamais.
 - **Raison** : l'API n'autorise pas les appels venant d'un autre site (pas de CORS), et son adresse reste privée.
 - **Alternative** : appels directs depuis le navigateur, avec CORS à ouvrir sur l'API.
-- **Impact** : code de lecture marqué « réservé au serveur » dans `frontend/lib/`.
+- **Impact** : code de lecture marqué « réservé au serveur » dans `kasa_front/lib/`.
 - **À retenir** : « Next.js est le guichet unique entre le visiteur et l'API. »
 
 ## D6 - Adresses par slug

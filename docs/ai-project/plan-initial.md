@@ -111,7 +111,7 @@ Largeurs lues : accueil desktop 1440, logement mobile 390, favoris mobile 390, m
 Navigateur
    |  HTML déjà rendu, puis interactions (carrousel, cœurs, formulaires)
    v
-Next.js (frontend/)
+Next.js (kasa_front/)
    |- Composants serveur : pages, SEO, lecture des logements
    |- Composants client  : carrousel, collapse, favoris, menu mobile
    |- Session            : cookie httpOnly contenant le JWT
@@ -124,7 +124,7 @@ Organisation du dépôt proposée :
 
 ```
 OCR_Projet_12/
-  frontend/         application Next.js
+  kasa_front/       application Next.js
   dev-react-P12/    backend, historique d'origine conservé
   docs/             consigne et mémoire du projet
 ```
@@ -148,8 +148,8 @@ Contrôles communs à chaque lot : lint, typage, tests, build, relecture aveugle
 
 | Lot | Objectif | Exigences | Fichiers estimés | Dépend de | Critères et tests |
 |---|---|---|---|---|---|
-| 0 | Socle : Git, outils de test, port, variables d'environnement, export des maquettes | T-1 | racine, configs `frontend/` | Validation, accès GitHub et Figma | Une commande par contrôle, toutes réussies |
-| 1 | Service API et types | S1-1, T-1 | `frontend/lib/` | 0 | 20 logements lus ; API arrêtée et slug inconnu gérés ; tests unitaires |
+| 0 | Socle : Git, outils de test, port, variables d'environnement, export des maquettes | T-1 | racine, configs `kasa_front/` | Validation, accès GitHub et Figma | Une commande par contrôle, toutes réussies |
+| 1 | Service API et types | S1-1, T-1 | `kasa_front/lib/` | 0 | 20 logements lus ; API arrêtée et slug inconnu gérés ; tests unitaires |
 | 2 | Charte, header, menu mobile, footer, 404, à propos | T-6, T-10 | `app/layout`, `components/layout/`, `app/a-propos` | 0 | Navigation clavier ; rendu à 390, 768 et 1440 px |
 | 3 | Accueil et cartes | S1-1, S1-3, T-2 | `app/page`, `components/property/` | 1, 2 | 20 cartes, liens valides, skeleton, console sans avertissement |
 | 4 | Page logement, carrousel, collapse, contact | S1-4, S1-5, T-3 | `app/logements/[slug]`, `components/carousel/` | 1, 2 | Boucle, clavier, cas d'une seule image, 404 ; tests unitaires |

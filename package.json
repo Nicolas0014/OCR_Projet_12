@@ -6,8 +6,8 @@
   },
   "scripts": {
     "dev:back": "cd dev-react-P12 && node -e \"process.env.PORT='4000'; require('./bin/www')\"",
-    "dev:front": "npm --prefix frontend run dev",
-    "check": "npm --prefix frontend run lint && npm --prefix frontend run typecheck && npm --prefix frontend run test && npm --prefix frontend run build",
-    "check:all": "npm --prefix frontend run lint && npm --prefix frontend run typecheck && npm --prefix frontend run test && npm --prefix frontend run test:e2e"
+    "dev:front": "npm --prefix kasa_front run dev",
+    "check": "npm --prefix kasa_front run lint && npm --prefix kasa_front run typecheck && npm --prefix kasa_front run test && npm --prefix kasa_front run build",
+    "check:all": "npm --prefix kasa_front run lint && npm --prefix kasa_front run typecheck && npm --prefix kasa_front run test && npm --prefix kasa_front run test:e2e"
   }
 }

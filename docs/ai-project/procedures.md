@@ -7,9 +7,9 @@ Prérequis : Node `^22.18.0 || >=24.0.0` et npm.
 Depuis la racine :
 
 - `npm --prefix dev-react-P12 ci`
-- `npm --prefix frontend ci`
-- `cd frontend && npx playwright install chromium` (tests dans le navigateur)
-- Copier `frontend/.env.example` en `frontend/.env.local`
+- `npm --prefix kasa_front ci`
+- `cd kasa_front && npx playwright install chromium` (tests dans le navigateur)
+- Copier `kasa_front/.env.example` en `kasa_front/.env.local`
 
 ## Lancement
 
