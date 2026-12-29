@@ -36,8 +36,8 @@
 
 | Sujet | À traiter |
 |---|---|
-| Lien d'un dépôt GitHub vide | Attendu de l'étudiant |
-| Copie de la maquette Figma | Attendue de l'étudiant, avant le lot 2 |
+| Dépôt GitHub | Relié et publié le 29/12/2026 : https://github.com/Nicolas0014/OCR_Projet_12 |
+| Copie de la maquette Figma | Créée par l'étudiant, lien attendu avant le lot 2 |
 | Police : Geist est chargée mais inutilisée | Lot 2, selon la maquette |
 | Hors du cache, une page ne distingue pas « API éteinte » de « API en erreur » | Lot 3 : un seul message « service indisponible » |
 | L'API doit tourner pendant la construction du site | Lots 3 et 11 |
